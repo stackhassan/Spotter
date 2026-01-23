@@ -150,20 +150,38 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar - Orange/Pink/Rose theme */
 ::-webkit-scrollbar {
   width: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: white;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #e5e7eb;
+  background: #fef3f2;
   border-radius: 5px;
 }
 
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #f97316, #ec4899, #f43f5e);
+  border-radius: 5px;
+  border: 2px solid #fef3f2;
+}
+
 ::-webkit-scrollbar-thumb:hover {
-  background: #d1d5db;
+  background: linear-gradient(to bottom, #ea580c, #db2777, #e11d48);
+}
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #f97316 #fef3f2;
+}
+
+/* Ensure Radix UI Popover portals have high z-index */
+[data-radix-portal] {
+  z-index: 99999 !important;
+}
+
+/* Ensure PopoverContent is above everything */
+[data-radix-popper-content-wrapper] {
+  z-index: 99999 !important;
 }

@@ -4,7 +4,7 @@ import { Plane, Zap, DollarSign, Filter } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen relative flex flex-col justify-center items-center overflow-hidden bg-gradient-to-br from-orange-50 via-pink-50 to-rose-50">
+    <div className="min-h-screen relative flex flex-col justify-center items-center overflow-x-hidden bg-gradient-to-br from-orange-50 via-pink-50 to-rose-50">
       {/* Vibrant Background Pattern */}
       <div className="absolute inset-0 z-0">
         <div className="absolute top-0 left-0 w-96 h-96 bg-gradient-to-br from-orange-400/30 to-pink-400/30 rounded-full blur-3xl animate-pulse" />
